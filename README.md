@@ -62,7 +62,7 @@ screenshots/     Ekran görüntüleri
 
 | Ana sayfa | Ürün listesi | Kategori | Arama |
 |---|---|---|---|
-| <img src="screenshots/01-ana-sayfa.png" width="200"> | <img src="screenshots/02-urun-listesi.png" width="200"> | <img src="screenshots/03-kategori.png" width="200"> | <img src="screenshots/04-arama.png" width="200"> |
+| <img src="screenshots/01-home.png" width="200"> | <img src="screenshots/02-urun-listesi.png" width="200"> | <img src="screenshots/03-kategori.png" width="200"> | <img src="screenshots/04-arama.png" width="200"> |
 
 | Ürün detayı | Açıklama | Sepet | Boş sepet |
 |---|---|---|---|
