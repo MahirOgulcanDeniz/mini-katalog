@@ -1,0 +1,11 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+  errors:
+    # Yönerge material.dart kullanılmasını istiyor. Yeni Flutter sürümleri bunun
+    # yerine ayrı bir paket (material_ui) önerdiği için uyarı veriyor.
+    deprecated_member_use: ignore
